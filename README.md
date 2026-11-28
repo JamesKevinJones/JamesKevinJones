@@ -89,10 +89,10 @@
 <br/>
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/JamesKevinJones/evalbench/pull/1) in [JamesKevinJones/evalbench](https://github.com/JamesKevinJones/evalbench)
-2. 💪 Opened PR [#1](https://github.com/JamesKevinJones/starmatch/pull/1) in [JamesKevinJones/starmatch](https://github.com/JamesKevinJones/starmatch)
-3. 💪 Opened PR [#2](https://github.com/JamesKevinJones/seatflow/pull/2) in [JamesKevinJones/seatflow](https://github.com/JamesKevinJones/seatflow)
-4. 💪 Opened PR [#2](https://github.com/JamesKevinJones/tiny-gpt/pull/2) in [JamesKevinJones/tiny-gpt](https://github.com/JamesKevinJones/tiny-gpt)
+1. 🗣 Commented on [#132](https://github.com/clipy-recorder/clipy/pull/132#issuecomment-7237901583) in [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)
+2. 🗣 Commented on [#72](https://github.com/clipy-recorder/clipy/issues/72#issuecomment-7235013461) in [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)
+3. 💪 Opened PR [#132](https://github.com/clipy-recorder/clipy/pull/132) in [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)
+4. 💪 Opened PR [#1](https://github.com/JamesKevinJones/evalbench/pull/1) in [JamesKevinJones/evalbench](https://github.com/JamesKevinJones/evalbench)
 <!--END_SECTION:activity-->
 
 </details>
