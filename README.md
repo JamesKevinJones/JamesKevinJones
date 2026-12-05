@@ -89,10 +89,10 @@
 <br/>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#120](https://github.com/aiwatchdogsindia/aiwatchdogs.in/pull/120) in [aiwatchdogsindia/aiwatchdogs.in](https://github.com/aiwatchdogsindia/aiwatchdogs.in)
-2. 💪 Opened PR [#120](https://github.com/aiwatchdogsindia/aiwatchdogs.in/pull/120) in [aiwatchdogsindia/aiwatchdogs.in](https://github.com/aiwatchdogsindia/aiwatchdogs.in)
-3. 🗣 Commented on [#132](https://github.com/clipy-recorder/clipy/pull/132#issuecomment-7237901583) in [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)
-4. 🗣 Commented on [#72](https://github.com/clipy-recorder/clipy/issues/72#issuecomment-7235013461) in [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)
+1. 🎉 Merged PR [#1](https://github.com/JamesKevinJones/ScrapeSmith/pull/1) in [JamesKevinJones/ScrapeSmith](https://github.com/JamesKevinJones/ScrapeSmith)
+2. 🎉 Merged PR [#2](https://github.com/JamesKevinJones/boss-battle-dvm-agent/pull/2) in [JamesKevinJones/boss-battle-dvm-agent](https://github.com/JamesKevinJones/boss-battle-dvm-agent)
+3. 🎉 Merged PR [#2](https://github.com/JamesKevinJones/decidra/pull/2) in [JamesKevinJones/decidra](https://github.com/JamesKevinJones/decidra)
+4. 🎉 Merged PR [#2](https://github.com/JamesKevinJones/job-rag/pull/2) in [JamesKevinJones/job-rag](https://github.com/JamesKevinJones/job-rag)
 <!--END_SECTION:activity-->
 
 </details>
